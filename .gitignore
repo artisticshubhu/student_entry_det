@@ -1,0 +1,8 @@
+tut.html
+.venv/
+*.onnx
+data/
+dir.txt
+models/
+practice/
+src/__pycache__/
